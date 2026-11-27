@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="VA Josh provides reliable virtual assistant services including data entry, admin support, web research, email management and calendar assistance.">
+  <meta name="theme-color" content="#10243a">
+  <title>VA Josh | Reliable Virtual Assistant Services</title>
+  <style>
+    :root{--navy:#10243a;--blue:#2563eb;--cyan:#dff4f5;--ink:#172033;--muted:#657286;--paper:#f7f9fc;--white:#fff}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--ink);background:var(--white);line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1100px,92%);margin:auto}
+    header{background:rgba(255,255,255,.96);position:sticky;top:0;z-index:10;border-bottom:1px solid #e8edf4}
+    nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-size:1.25rem;font-weight:850;color:var(--navy);letter-spacing:-.5px}.brand span{color:var(--blue)}
+    .navlinks{display:flex;gap:25px;font-size:.92rem;font-weight:650;color:#46556a}.navlinks a:hover{color:var(--blue)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;background:var(--blue);color:white;padding:13px 21px;border-radius:9px;font-weight:750;border:0;cursor:pointer;transition:.2s}.btn:hover{background:#174bc0;transform:translateY(-1px)}.btn.outline{background:transparent;color:var(--navy);border:1px solid #cbd5e1}
+    .hero{background:linear-gradient(125deg,#10243a 0%,#173e64 65%,#236b83 100%);color:white;padding:92px 0 88px;overflow:hidden}
+    .hero-grid{display:grid;grid-template-columns:1.25fr .75fr;align-items:center;gap:50px}.eyebrow{color:#a9dff0;text-transform:uppercase;letter-spacing:2px;font-size:.78rem;font-weight:800}
+    h1{font-size:clamp(2.5rem,5vw,4.5rem);line-height:1.06;letter-spacing:-2px;margin:15px 0 20px}.hero p{font-size:1.12rem;color:#d9e6f1;max-width:610px;margin:0 0 28px}.hero .btn{background:#fff;color:var(--navy)}.hero .btn.outline{color:white;border-color:#7891a9;margin-left:10px}
+    .hero-card{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.2);border-radius:22px;padding:30px;backdrop-filter:blur(5px);box-shadow:0 20px 55px #07192b55}
+    .avatar{width:78px;height:78px;border-radius:22px;background:#dff4f5;color:var(--navy);display:grid;place-items:center;font-size:2rem;font-weight:900;margin-bottom:18px}
+    .hero-card h3{font-size:1.35rem;margin:0 0 5px}.hero-card p{font-size:.95rem;margin:0;color:#d3e0ec}.checklist{display:grid;gap:12px;margin-top:24px}.check{display:flex;gap:10px;align-items:center;color:#f2f7fb;font-size:.95rem}.check b{color:#a9e8d3}
+    section{padding:78px 0}.section-tag{color:var(--blue);font-weight:800;text-transform:uppercase;letter-spacing:1.5px;font-size:.76rem}.section-title{font-size:clamp(1.9rem,3.5vw,2.8rem);line-height:1.15;letter-spacing:-1px;margin:10px 0 12px;color:var(--navy)}.lead{color:var(--muted);max-width:650px;margin:0}
+    .services{background:var(--paper)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}.card{background:white;border:1px solid #e7edf5;border-radius:16px;padding:25px;box-shadow:0 8px 25px #10243a08}.ico{width:46px;height:46px;border-radius:12px;background:#eaf1ff;color:var(--blue);display:grid;place-items:center;font-size:1.35rem;margin-bottom:15px}.card h3{margin:0 0 7px;color:var(--navy);font-size:1.12rem}.card p{margin:0;color:var(--muted);font-size:.94rem}
+    .about-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:55px;align-items:center}.about-panel{background:var(--cyan);border-radius:20px;padding:34px}.about-panel strong{font-size:2.5rem;color:var(--navy);display:block;line-height:1.1}.about-panel span{color:#45616d}.about-copy p{color:var(--muted)}.pills{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}.pill{background:#eef3f9;border:1px solid #e1e8f0;color:#33445b;border-radius:999px;padding:7px 12px;font-size:.84rem;font-weight:650}
+    .process{background:var(--paper)}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:32px}.step{padding:23px;background:white;border-radius:14px;border:1px solid #e8edf4}.num{font-size:.8rem;font-weight:900;color:var(--blue);letter-spacing:1px}.step h3{margin:8px 0 5px;color:var(--navy)}.step p{margin:0;color:var(--muted);font-size:.93rem}
+    .cta{background:var(--navy);color:white;text-align:center;padding:70px 20px}.cta h2{font-size:clamp(2rem,4vw,3rem);line-height:1.12;margin:0 0 12px}.cta p{color:#d2deea;max-width:620px;margin:0 auto 25px}.cta .btn{background:white;color:var(--navy)}
+    footer{padding:27px 0;color:#6a7788;font-size:.88rem}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    @media(max-width:760px){.navlinks{display:none}.hero{padding:68px 0}.hero-grid,.about-grid{grid-template-columns:1fr;gap:30px}.cards{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr}section{padding:60px 0}.hero-card{max-width:480px}}
+    @media(max-width:480px){.cards{grid-template-columns:1fr}.hero .btn.outline{margin:10px 0 0}.hero h1{letter-spacing:-1.2px}}
+  </style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <a class="brand" href="#home">VA <span>JOSH.</span></a>
+  <div class="navlinks"><a href="#services">Services</a><a href="#about">About</a><a href="#process">How I Work</a><a href="#contact">Contact</a></div>
+  <a class="btn" href="#contact">Hire Me</a>
+</nav></div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+  <div><div class="eyebrow">Your dependable online support partner</div>
+    <h1>More time for your business. Less time on busywork.</h1>
+    <p>Hello! I'm Josue, also known as VA Josh. I help busy business owners stay organized through dependable virtual assistance, accurate data entry and day-to-day administrative support.</p>
+    <a class="btn" href="#contact">Let's Work Together</a><a class="btn outline" href="#services">Explore Services</a>
+  </div>
+  <aside class="hero-card"><div class="avatar">VJ</div><h3>Josue Villamor</h3><p>Beginner General Virtual Assistant · Philippines</p>
+    <div class="checklist"><div class="check"><b>✓</b> Organized administrative support</div><div class="check"><b>✓</b> Careful and accurate data entry</div><div class="check"><b>✓</b> Friendly, professional communication</div><div class="check"><b>✓</b> Eager to learn your workflow</div></div>
+  </aside>
+</div></section>
+<section class="services" id="services"><div class="wrap">
+  <div class="section-tag">What I can help with</div><h2 class="section-title">Practical support for your everyday tasks.</h2><p class="lead">Get help with the essential tasks that keep your business moving, so you can focus on your priorities.</p>
+  <div class="cards">
+    <article class="card"><div class="ico">▤</div><h3>Data Entry</h3><p>Accurate data input, spreadsheet updates, copy-paste tasks and organized digital records.</p></article>
+    <article class="card"><div class="ico">✉</div><h3>Email Management</h3><p>Inbox organization, message sorting, draft replies and follow-up tracking based on your instructions.</p></article>
+    <article class="card"><div class="ico">⌕</div><h3>Web Research</h3><p>Online research, information gathering and neatly organized research results.</p></article>
+    <article class="card"><div class="ico">▦</div><h3>Admin Support</h3><p>Document preparation, file organization, task lists and routine administrative assistance.</p></article>
+    <article class="card"><div class="ico">◷</div><h3>Calendar Assistance</h3><p>Calendar updates, appointment coordination and reminders to help you stay on schedule.</p></article>
+    <article class="card"><div class="ico">▧</div><h3>Simple Canva Tasks</h3><p>Basic social media graphics, simple layouts and content formatting using Canva.</p></article>
+  </div>
+</div></section>
+<section id="about"><div class="wrap about-grid">
+  <div class="about-panel"><strong>Reliable.<br>Organized.<br>Ready to help.</strong><span>A helpful extra pair of hands for your business.</span></div>
+  <div class="about-copy"><div class="section-tag">A little about me</div><h2 class="section-title">Hi, I'm Josue — your VA Josh.</h2>
+    <p>I'm building my career as a General Virtual Assistant with a focus on administrative support. I value clear instructions, careful work and continuous learning. My goal is to make your daily workload easier by handling tasks with attention and professionalism.</p>
+    <p>I'm open to entry-level projects and opportunities to grow with business owners, entrepreneurs and small teams.</p>
+    <div class="pills"><span class="pill">Google Workspace</span><span class="pill">Microsoft Excel</span><span class="pill">Canva</span><span class="pill">Trello</span><span class="pill">Zoom</span><span class="pill">ChatGPT</span><span class="pill">CapCut</span></div>
+  </div>
+</div></section>
+<section class="process" id="process"><div class="wrap"><div class="section-tag">Simple and clear</div><h2 class="section-title">How we'll work together.</h2><p class="lead">A straightforward process designed to understand your needs and keep tasks on track.</p>
+  <div class="steps">
+    <article class="step"><div class="num">STEP 01</div><h3>Tell me what you need</h3><p>Share your goals, task details, preferred tools and deadline.</p></article>
+    <article class="step"><div class="num">STEP 02</div><h3>Agree on the plan</h3><p>We'll confirm the scope, priorities, deliverables and rate before work begins.</p></article>
+    <article class="step"><div class="num">STEP 03</div><h3>Get organized support</h3><p>I'll work through the agreed tasks and provide updates as needed.</p></article>
+  </div>
+</div></section>
+<section class="cta" id="contact"><div class="wrap"><h2>Ready to get a little time back?</h2><p>Have an admin task or a project in mind? Send me a message and let's discuss how I can help.</p>
+  <a class="btn" href="mailto:josuevillamor65@gmail.com?subject=Virtual%20Assistant%20Inquiry">Email VA Josh</a>
+  <p style="font-size:.9rem;margin-top:18px">josuevillamor65@gmail.com · Philippines</p>
+</div></section>
+</main>
+<footer><div class="wrap foot"><span>© 2026 VA Josh · Josue Villamor</span><span>Virtual Assistant · Admin Support · Data Entry</span></div></footer>
+</body></html>
