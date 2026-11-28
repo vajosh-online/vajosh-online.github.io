@@ -5,31 +5,42 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="VA Josh — General Virtual Assistant providing administrative and digital support.">
 <meta name="theme-color" content="#080808">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Cinzel+Decorative:wght@700;900&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <title>VA Josh | General Virtual Assistant</title>
 <style>
 :root{--black:#080808;--panel:#121212;--gold:#d6ad62;--gold-light:#f2d99f;--white:#f8f5ef;--muted:#bcb5a8;--line:rgba(214,173,98,.25)}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--black);color:var(--white);font-family:Arial,Helvetica,sans-serif;line-height:1.65}a{text-decoration:none;color:inherit}.wrap{width:min(1120px,calc(100% - 38px));margin:auto}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--black);color:var(--white);font-family:"Outfit",Arial,sans-serif;line-height:1.7;letter-spacing:.08px}a{text-decoration:none;color:inherit}.wrap{width:min(1120px,calc(100% - 38px));margin:auto}
 header{position:sticky;top:0;z-index:10;background:rgba(8,8,8,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-nav{min-height:72px;display:flex;justify-content:space-between;align-items:center;gap:20px}.logo{font-size:1.25rem;font-weight:900;letter-spacing:2px}.logo span{color:var(--gold)}.navlinks{display:flex;gap:25px;color:var(--muted);font-size:.92rem}.navlinks a:hover{color:var(--gold-light)}
+nav{min-height:72px;display:flex;justify-content:space-between;align-items:center;gap:20px}.logo{font-family:"Cinzel Decorative",Georgia,serif;font-size:1.12rem;font-weight:900;letter-spacing:1.7px}.logo span{color:var(--gold)}.navlinks{display:flex;gap:25px;color:var(--muted);font-size:.92rem}.navlinks a:hover{color:var(--gold-light)}
 .btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 21px;border-radius:30px;background:linear-gradient(135deg,var(--gold-light),var(--gold));color:#17120a;font-weight:800;border:1px solid var(--gold);transition:.25s}.btn:hover,.social-btn:hover{transform:translateY(-3px);filter:brightness(1.1)}
 .btn-outline{background:transparent;color:var(--gold-light)}
 .hero{padding:90px 0 85px;background:radial-gradient(ellipse at 80% 30%,rgba(214,173,98,.17),transparent 38%),linear-gradient(135deg,#111 0%,#080808 65%)}
-.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:55px;align-items:center}.eyebrow{color:var(--gold);font-weight:800;letter-spacing:3px;text-transform:uppercase;font-size:.76rem}
-h1{font-size:clamp(3rem,7vw,5.6rem);line-height:1.02;letter-spacing:-3px;margin:18px 0}h1 span,.gold{color:var(--gold-light)}.lead{color:#c9c2b6;max-width:620px;font-size:1.1rem}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:28px}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:55px;align-items:center}.eyebrow{font-family:"Outfit",Arial,sans-serif;color:var(--gold);font-weight:800;letter-spacing:3.2px;text-transform:uppercase;font-size:.73rem}
+h1{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(3.4rem,7.5vw,6.1rem);font-weight:700;line-height:.98;letter-spacing:-1.1px;margin:18px 0}h1 span,.gold{color:var(--gold-light)}.lead{color:#c9c2b6;max-width:620px;font-size:1.1rem}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:28px}
 .computer-scene{min-height:310px;display:grid;place-items:center;position:relative}.glow{position:absolute;width:280px;height:280px;border-radius:50%;background:rgba(214,173,98,.13);filter:blur(40px)}
 .monitor{position:relative;width:min(350px,100%);height:220px;border:8px solid #29251e;border-bottom-width:15px;border-radius:15px;background:linear-gradient(145deg,#171717,#090909);box-shadow:0 20px 55px #000,0 0 0 1px var(--gold);padding:18px}
 .screen-top{height:8px;width:65px;border-radius:9px;background:var(--gold);margin-bottom:20px}.screen-line{height:7px;background:#403522;border-radius:6px;margin:12px 0;width:85%}.screen-line.short{width:52%}.screen-line.goldline{background:linear-gradient(90deg,var(--gold),#80602e);width:70%}
 .monitor:after{content:"";position:absolute;width:65px;height:36px;background:#29251e;bottom:-50px;left:calc(50% - 32px);clip-path:polygon(30% 0,70% 0,85% 100%,15% 100%)}
 .desk{position:absolute;width:310px;height:9px;background:linear-gradient(90deg,#5c4525,var(--gold),#5c4525);bottom:37px;border-radius:8px;box-shadow:0 12px 25px #000}
 .keyboard{position:absolute;bottom:17px;width:120px;height:9px;border-radius:4px;background:#28231b;border:1px solid #70552e}
-section{padding:78px 0}.section-head{max-width:720px;margin-bottom:34px}.section-head h2{font-size:clamp(2rem,4vw,3rem);line-height:1.12;margin:10px 0}.section-head p,.muted{color:var(--muted)}
+section{padding:78px 0}.section-head{max-width:720px;margin-bottom:34px}.section-head h2{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(2.35rem,4.5vw,3.35rem);font-weight:700;letter-spacing:-.35px;line-height:1.08;margin:10px 0}.section-head p,.muted{color:var(--muted)}
 .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}.panel,.service-card{background:linear-gradient(145deg,#171717,#101010);border:1px solid var(--line);border-radius:20px;padding:27px}.panel p{color:var(--muted)}.checklist{list-style:none;padding:0}.checklist li{margin:12px 0}.checklist li:before{content:"✓";color:var(--gold);font-weight:bold;margin-right:10px}
 .dark-section{background:#0e0e0e;border-top:1px solid rgba(255,255,255,.035);border-bottom:1px solid rgba(255,255,255,.035)}
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.service-card .symbol{font-size:1.7rem;color:var(--gold)}.service-card h3{margin:10px 0 5px}.service-card p{color:var(--muted);font-size:.94rem;margin:0}
 .tools{display:flex;flex-wrap:wrap;gap:12px}.tool{padding:10px 16px;border:1px solid var(--line);border-radius:25px;background:#121212;color:#e8dfce;font-weight:650}
 .social-section{background:radial-gradient(ellipse at top,rgba(214,173,98,.16),transparent 60%),#090909;text-align:center}.social-section .section-head{margin-left:auto;margin-right:auto}
-.social-buttons{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-top:28px}.social-btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-width:145px;padding:14px 20px;border-radius:30px;text-decoration:none;color:#fff;font-weight:800;border:1px solid rgba(255,255,255,.12);transition:.25s}
-.email{background:#987235}.youtube{background:#c92323}.facebook{background:#1877f2}.whatsapp{background:#168c50}.instagram{background:linear-gradient(120deg,#7946a8,#d04478,#e69b42)}.tiktok{background:#202020;border-color:#555}
+.social-buttons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px;max-width:820px;margin:34px auto 0}
+.social-btn{font-family:"Outfit",Arial,sans-serif;position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:center;justify-content:center;gap:12px;min-height:66px;padding:17px 22px;border-radius:17px;text-decoration:none;color:#fff;font-weight:700;font-size:.98rem;letter-spacing:.45px;border:1px solid rgba(255,255,255,.18);box-shadow:0 9px 24px rgba(0,0,0,.32),inset 0 1px 0 rgba(255,255,255,.18);transition:transform .25s ease,box-shadow .25s ease,filter .25s ease}
+.social-btn:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(120deg,rgba(255,255,255,.17),transparent 48%,rgba(0,0,0,.15))}
+.social-btn:after{content:"";position:absolute;z-index:-1;width:90px;height:160%;top:-30%;left:-120px;transform:rotate(25deg);background:rgba(255,255,255,.16);transition:left .55s ease}
+.social-btn:hover{transform:translateY(-5px);filter:brightness(1.12);box-shadow:0 16px 30px rgba(0,0,0,.42),0 0 20px rgba(214,173,98,.15)}
+.social-btn:hover:after{left:120%}.social-btn:focus-visible{outline:3px solid var(--gold-light);outline-offset:4px}
+.social-icon{width:31px;height:31px;display:grid;place-items:center;border-radius:10px;background:rgba(0,0,0,.2);font-size:1.2rem;line-height:1}
+.email{background:linear-gradient(135deg,#f0d59a,#a87932);color:#17120a;border-color:#f0d59a}.youtube{background:linear-gradient(135deg,#ff4545,#a90000)}.facebook{background:linear-gradient(135deg,#3995ff,#1453b7)}.whatsapp{background:linear-gradient(135deg,#35d887,#087a43)}.instagram{background:linear-gradient(120deg,#6841ad,#d33d82,#f2a13c)}.tiktok{background:linear-gradient(135deg,#252525,#080808);border-color:#777;box-shadow:0 9px 24px rgba(0,0,0,.32),inset 0 0 0 1px rgba(0,220,220,.18)}
+@media(max-width:650px){.social-buttons{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.social-btn{min-width:0;min-height:60px;padding:13px 10px;font-size:.92rem}}
+@media(max-width:360px){.social-buttons{grid-template-columns:1fr}}
 .contact{background:linear-gradient(135deg,#17130d,#0b0b0b);text-align:center;border-top:1px solid var(--line)}.contact-inner{max-width:720px;margin:auto}.contact-inner p{color:var(--muted)}footer{padding:25px 0;color:#918a7e;font-size:.85rem}.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 @media(max-width:800px){.hero-grid,.about-grid{grid-template-columns:1fr}.hero{padding:65px 0}.computer-scene{min-height:290px}.cards{grid-template-columns:repeat(2,1fr)}.navlinks{gap:13px;font-size:.82rem}}
 @media(max-width:560px){.wrap{width:calc(100% - 30px)}.navlinks{display:none}.cards{grid-template-columns:1fr}section{padding:62px 0}h1{letter-spacing:-2px}.social-btn{min-width:calc(50% - 8px);padding:13px 10px}.foot{display:block;text-align:center}}
@@ -37,7 +48,7 @@ section{padding:78px 0}.section-head{max-width:720px;margin-bottom:34px}.section
 </head>
 <body>
 <header><nav class="wrap">
-<a class="logo" href="#home">VA <span>JOSH </span></a>
+<a class="logo" href="#home">VA <span>JOSH.</span></a>
 <div class="navlinks"><a href="#about">VA Josh</a><a href="#services">Services</a><a href="#tools">Tools</a><a href="#connect">Connect</a></div>
 <a class="btn" href="#connect">Let's Connect</a>
 </nav></header>
@@ -48,7 +59,7 @@ section{padding:78px 0}.section-head{max-width:720px;margin-bottom:34px}.section
 <div class="eyebrow">General Virtual Assistant</div>
 <h1>Smart support.<br><span>Smoother work.</span></h1>
 <p class="lead">Hello! I'm Josue Villamor, also known as VA Josh. I provide dependable virtual assistance for everyday administrative tasks, helping business owners stay organized, productive, and focused.</p>
-<div class="actions"><a class="btn" href="mailto:josuevillamor65@gmail.com?subject=Virtual%20Assistant%20Inquiry">✉ Email Me</a><a class="btn btn-outline" href="#services">Explore Services</a></div>
+<div class="actions"><a class="btn" href="mailto:josuevillamor65@gmail.com?subject=Virtual%20Assistant%20Inquiry"><span class="social-icon">✉</span><span>Email Me</span></a><a class="btn btn-outline" href="#services">Explore Services</a></div>
 </div>
 <div class="computer-scene" aria-label="Decorative computer workstation illustration"><div class="glow"></div><div class="monitor"><div class="screen-top"></div><div class="screen-line goldline"></div><div class="screen-line"></div><div class="screen-line short"></div><div class="screen-line goldline"></div><div class="screen-line short"></div></div><div class="desk"></div><div class="keyboard"></div></div>
 </div></section>
@@ -75,12 +86,12 @@ section{padding:78px 0}.section-head{max-width:720px;margin-bottom:34px}.section
 <section class="social-section dark-section" id="connect"><div class="wrap">
 <div class="section-head"><div class="eyebrow">Stay connected</div><h2>Connect with <span class="gold">VA Josh</span></h2><p>Choose a platform below. Some social links are temporary placeholders and can be updated with your profile URLs later.</p></div>
 <div class="social-buttons">
-<a class="social-btn email" href="mailto:josuevillamor65@gmail.com?subject=Virtual%20Assistant%20Inquiry">✉ Email Me</a>
-<a class="social-btn youtube" href="#" aria-label="YouTube link to be added">▶ YouTube</a>
-<a class="social-btn facebook" href="https://www.facebook.com/share/1CEfCZrPDA/" target="_blank" rel="noopener noreferrer">f Facebook</a>
-<a class="social-btn whatsapp" href="#" aria-label="WhatsApp link to be added">◉ WhatsApp</a>
-<a class="social-btn instagram" href="#" aria-label="Instagram link to be added">◎ Instagram</a>
-<a class="social-btn tiktok" href="#" aria-label="TikTok link to be added">♪ TikTok</a>
+<a class="social-btn email" href="mailto:josuevillamor65@gmail.com?subject=Virtual%20Assistant%20Inquiry"><span class="social-icon">✉</span><span>Email Me</span></a>
+<a class="social-btn youtube" href="#" aria-label="YouTube link to be added"><span class="social-icon">▶</span><span>YouTube</span></a>
+<a class="social-btn facebook" href="https://www.facebook.com/share/1CEfCZrPDA/" target="_blank" rel="noopener noreferrer"><span class="social-icon">f</span><span>Facebook</span></a>
+<a class="social-btn whatsapp" href="#" aria-label="WhatsApp link to be added"><span class="social-icon">◉</span><span>WhatsApp</span></a>
+<a class="social-btn instagram" href="#" aria-label="Instagram link to be added"><span class="social-icon">◎</span><span>Instagram</span></a>
+<a class="social-btn tiktok" href="#" aria-label="TikTok link to be added"><span class="social-icon">♪</span><span>TikTok</span></a>
 </div>
 </div></section>
 
